@@ -24,7 +24,15 @@ N/A
   - [ESIP Semantic Portal](http://semanticportal.esipfed.org/ontologies) - one of the two ontology repositories available at ESIP.
 
 1. **Phase 1 strategy**
+  - everyone to checkout the [Any23 codebase](https://github.com/apache/any23), compile and install the codebase and attempt to use the [basic-crawler](http://any23.apache.org/getting-started.html#crawler-tool) to extract structured data from the [PO.DAAC dataset landing pages](http://podaac.jpl.nasa.gov/datasetlist)
+  - create a Maven project within the [ESKG Github repos](https://github.com/ESIPFed/eskg)
+  - document phase 1 strategy at the [ESKG wiki](https://github.com/ESIPFed/eskg/wiki/ESKG-Project-Phase-1)
+  - document phase 2 strategy at the [ESKG wiki](https://github.com/ESIPFed/eskg/wiki/ESKG-Project-Phase-2)
+  - build storage and persistence code in ESKG project to send extracted data from Any23 to one or more of the ESIP  ontology repositories.
 1. **Phase 2 strategy**
+  - further investigate use of OpenIE as a mechanism for achieving relationship extraction from the PO.DAAC dataset landing pages.
 
 ## TODO's
-
+  - everyone to have a look at phase 1, especially Any23
+  - everyone to subscribe to the Apache Any23 mailing lists
+  - folks to apply to Apache travel assistance via http://apache.org/travel
