@@ -17,6 +17,8 @@ N/A
 ## Minutes
 1. Round the room took place, we were pleased to have both Justin and Kejin join us today
 1. Existing technologies which were covered
+  - a
+  - b
 
 1. Phase 1 strategy
 
