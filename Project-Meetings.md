@@ -1,10 +1,10 @@
 # February 22nd, 2017
 
 ## Attendees
-
+Yongyao, Lewis
 
 ## Apologies
-Justin
+Justin, Kejin
 
 ## Review of Previous TODO's
   - everyone to have a look at phase 1, especially Any23
@@ -16,12 +16,13 @@ Justin
 1. Conference platforms for dissemination of the ESKG work
 
 ## Minutes
-1. a
-1. b
-1. c
+1. Lewis is working on [ANY23-304 Add extractor for OpenIE 1st pass](https://github.com/apache/any23/pull/33) and will notify the team when the pull request is merged into Any23 master.
+1. Yongyao is working on the new subproject [xsd2owl](https://github.com/mudrod/xsd2owl) which will enable generated of OWL from the [Directory Interchange Format (DIF) Standard XSD](https://earthdata.nasa.gov/standards/directory-interchange-format-dif-standard). It looks like there is a bug somewhere which is described [here](https://github.com/srdc/ontmalizer/issues/14).
 
 ## TODO's
-  - 
+  - Lewis to update team on progress of ANY23-304
+  - Yongyao to update team on progress of xsd2owl bug(s)
+  - Lewis to pull together a roadmap for the ESKG project completion which will also be used for the Mudrod project. 
 
 # January 24th, 2017
 
