@@ -1,3 +1,28 @@
+# February 22nd, 2017
+
+## Attendees
+
+
+## Apologies
+Justin
+
+## Review of Previous TODO's
+  - everyone to have a look at phase 1, especially Any23
+  - everyone to subscribe to the Apache Any23 mailing lists
+  - folks to apply to Apache travel assistance via http://apache.org/travel
+
+## Agenda
+1. Update on Source Code
+1. Conference platforms for dissemination of the ESKG work
+
+## Minutes
+1. a
+1. b
+1. c
+
+## TODO's
+  - 
+
 # January 24th, 2017
 
 ## Attendees
