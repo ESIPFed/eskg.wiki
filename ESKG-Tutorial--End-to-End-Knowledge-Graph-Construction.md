@@ -4,7 +4,7 @@ The example uses textual content relating to the popular [Aquarius](http://podaa
 
 # Running OpenIE
 ```
-sbt "runMain edu.knowitall.openie.OpenIECli input output"
+sbt "runMain edu.knowitall.openie.OpenIECli --input-file $input_file --output-file $output_file"
 ```
 # Resulting Extractions
 The resulting extractions for the sample input data look as follows
