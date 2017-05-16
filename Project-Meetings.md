@@ -1,3 +1,32 @@
+# May 16th, 2017
+
+## Attendees
+Justin, Lewis
+
+## Apologies
+Yongyao, Kejin
+
+## Review of Previous TODO's
+  - Lewis to update team on progress of ANY23-304 (complete)
+  - Yongyao to update team on progress of xsd2owl bug(s) (TODO)
+  - Lewis to pull together a roadmap for the ESKG project completion which will also be used for the Mudrod project. (complete)
+
+## Agenda
+1. basic progress update
+1. planning for improvements to the codebase
+1. previous report out to ESIP
+1. future development ideas.
+
+## Minutes
+1. Lewis detailed progress of [ISSUE-14 Implement PODAACOntologyMapper.java](https://github.com/ESIPFed/eskg/issues/14) and showed output of PO.DAAC Webservices as present within the [ESIP COR](http://cor.esipfed.org/ont/?uri=http://sweet.jpl.nasa.gov/2.3/reprDataProduct.owl). This accounts for most of the progress to date.
+1. Lewis is working on addressing [ISSUE-9 mvn install issue](https://github.com/ESIPFed/eskg/issues/9) and will post a pull request in due course.
+1. Lewis suggested that the [OntoUploader](https://github.com/ESIPFed/eskg/blob/master/src/main/java/org/esipfed/eskg/portalservice/OntoUploader.java) should be abstracted into an Interface and individual implementations should be available for both the [ESIP COR](http://cor.esipfed.org/) **AND** [ESIP Semantic Portal](http://semanticportal.esipfed.org/), this ticket is being logged at [ISSUE-15 Refactor OntoUploader into an Interface](https://github.com/ESIPFed/eskg/issues/15)
+1. Lewis indicate that once the [NOAA Services](https://github.com/ESIPFed/eskg/issues/13) have been implemented, we should move on to a USGS resource.
+1. a LONG TERM goal for ESKG should be to make it in to the [LOD Cloud](http://lod-cloud.net/).
+
+## TODO's
+  - N/A
+
 # February 22nd, 2017
 
 ## Attendees
